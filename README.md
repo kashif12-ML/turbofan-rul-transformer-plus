@@ -47,6 +47,7 @@ archives from the [Releases](../../releases) page and unzip them in the reposito
 |---|---|
 | `mc_samples.zip` | MC-dropout samples of every run and the prepared test and calibration inputs |
 | `trained_models.zip` | Weights of the 215 networks of the main study: all ablation variants, cap sweep and global-normalization runs |
+| `robustness_models.zip` | Weights of the 210 robustness networks: cluster count, interaction features and retuned variants (FD002 and FD004) |
 
 ```bash
 python analyze_main.py --skip-occlusion --skip-latency --skip-trajectories --out check/main   # no TensorFlow needed
@@ -55,8 +56,8 @@ python analyze_tradeoff.py --out check/tradeoff
 python analyze_robustness.py --out check/robustness      # needs the C-MAPSS files (silhouette scores)
 ```
 
-The archives do not contain the weights of the 210 robustness networks (cluster count, interaction features, retuned
-variants); their predictions and MC-dropout samples are included.
+Of the three archives, these commands need only `mc_samples.zip`; the others are for running the networks. The prepared test
+inputs of the robustness networks are not included; `prepare_subset` in `train.py` rebuilds them from the C-MAPSS files.
 
 Compare the output with [`paper_tables/`](paper_tables). [`paper_tables/README.md`](paper_tables/README.md) lists
 which file belongs to which table or figure of the paper.
