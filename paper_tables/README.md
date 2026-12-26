@@ -1,7 +1,7 @@
 # Published tables and figures
 
 Point predictions are per-seed means of 50 MC-dropout passes clipped to [0, 125], averaged over five seeds.
-Table numbers are those of the accepted manuscript.
+Table numbers are those of the published paper.
 
 | Paper | File |
 |---|---|

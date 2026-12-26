@@ -3,7 +3,8 @@
 Code, configurations, trained models and per-engine predictions for the paper
 
 > K. Khan and M. H. Miraz, "A Lightweight Regime-Aware and Uncertainty-Aware Framework for Turbofan Remaining
-> Useful Life Prediction," *International Journal of Prognostics and Health Management*, accepted for publication, 2026.
+> Useful Life Prediction," *International Journal of Prognostics and Health Management*, vol. 17, no. 2, 2026.
+> https://doi.org/10.36001/ijphm.2026.v17i2.5083
 
 Transformer+ is a compact Transformer encoder (30k–384k parameters per network) for the four NASA C-MAPSS subsets.
 It combines K-means-based regime-wise normalization, learned regime embeddings, a squeeze-and-excitation channel
@@ -115,15 +116,16 @@ channel gate, not to the multi-head self-attention, which is present in every va
 ## Citation
 
 Please cite the paper if you use this code, the models or the predictions (see also [`CITATION.cff`](CITATION.cff)).
-Volume, article number and DOI will be added when the paper is published.
 
 ```bibtex
 @article{Khan2026TransformerPlus,
   author  = {Khan, Kashif and Miraz, Mahadi Hasan},
   title   = {A Lightweight Regime-Aware and Uncertainty-Aware Framework for Turbofan Remaining Useful Life Prediction},
   journal = {International Journal of Prognostics and Health Management},
+  volume  = {17},
+  number  = {2},
   year    = {2026},
-  note    = {Accepted for publication}
+  doi     = {10.36001/ijphm.2026.v17i2.5083}
 }
 ```
 
