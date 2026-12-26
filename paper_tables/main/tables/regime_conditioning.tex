@@ -1,0 +1,31 @@
+\begin{table*}[t]
+\centering
+\caption{Where the regime information acts (5-seed ensembles, full architecture): input normalisation per K-means cluster or with one global scaler, with or without the learned regime embedding. The first row of each subset is the proposed Full Transformer+; $\Delta$RMSE uses a paired engine-level bootstrap 95\% CI.}
+\label{tab:regime_conditioning}
+\footnotesize
+\begin{tabular}{@{}lrrrrrrr@{}}
+\toprule
+Subset & Normalisation & Regime embedding & RMSE & Single-model RMSE & $\Delta$RMSE vs Full [95\% CI] & Full better (seeds) & NASA \\
+\midrule
+FD001 & regime-wise & yes & 13.73 & 15.36 $\pm$ 0.78 & -- & -- & 272.3 \\
+FD001 & regime-wise & no & 14.11 & 15.58 $\pm$ 0.86 & +0.37 [-0.78, +1.52] & 4/5 & 303.1 \\
+FD001 & global & yes & 14.26 & 15.82 $\pm$ 1.13 & +0.53 [-0.55, +1.53] & 3/5 & 301.8 \\
+FD001 & global & no & 13.87 & 15.44 $\pm$ 1.25 & +0.13 [-0.98, +1.22] & 3/5 & 298.9 \\
+\midrule
+FD002 & regime-wise & yes & 12.82 & 14.44 $\pm$ 0.43 & -- & -- & 712.8 \\
+FD002 & regime-wise & no & 12.87 & 14.60 $\pm$ 0.81 & +0.05 [-0.75, +0.85] & 3/5 & 692.8 \\
+FD002 & global & yes & 13.23 & 14.42 $\pm$ 0.79 & +0.41 [-1.07, +1.99] & 3/5 & 679.9 \\
+FD002 & global & no & 14.70 & 16.61 $\pm$ 1.08 & +1.88 [-0.14, +3.92] & 5/5 & 1001.5 \\
+\midrule
+FD003 & regime-wise & yes & 13.42 & 14.61 $\pm$ 0.79 & -- & -- & 394.4 \\
+FD003 & regime-wise & no & 12.94 & 14.25 $\pm$ 0.45 & -0.48 [-1.58, +0.53] & 2/5 & 344.9 \\
+FD003 & global & yes & 13.51 & 14.95 $\pm$ 0.94 & +0.09 [-1.19, +1.37] & 3/5 & 385.7 \\
+FD003 & global & no & 14.42 & 15.76 $\pm$ 0.97 & +1.00 [-0.44, +2.41] & 5/5 & 466.3 \\
+\midrule
+FD004 & regime-wise & yes & 14.31 & 15.93 $\pm$ 0.61 & -- & -- & 927.3 \\
+FD004 & regime-wise & no & 14.40 & 16.02 $\pm$ 0.73 & +0.09 [-0.61, +0.84] & 3/5 & 947.9 \\
+FD004 & global & yes & 41.94 & 42.27 $\pm$ 1.66 & +27.62 [+24.71, +30.81] & 5/5 & 33079.8 \\
+FD004 & global & no & 42.98 & 42.99 $\pm$ 0.01 & +28.66 [+25.69, +31.84] & 5/5 & 38363.2 \\
+\bottomrule
+\end{tabular}
+\end{table*}

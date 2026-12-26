@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "If you use this software, the trained models or the predictions, please cite the paper."
+type: software
+title: "Transformer+: regime-aware and uncertainty-aware RUL prediction for turbofan engines"
+version: 1.0.0
+license: MIT
+authors:
+  - family-names: Khan
+    given-names: Kashif
+  - family-names: Miraz
+    given-names: Mahadi Hasan
+keywords:
+  - remaining useful life prediction
+  - C-MAPSS
+  - transformer networks
+  - operating regimes
+  - uncertainty estimation
+preferred-citation:
+  type: article
+  title: "A Lightweight Regime-Aware and Uncertainty-Aware Framework for Turbofan Remaining Useful Life Prediction"
+  authors:
+    - family-names: Khan
+      given-names: Kashif
+    - family-names: Miraz
+      given-names: Mahadi Hasan
+  journal: "International Journal of Prognostics and Health Management"
+  issn: "2153-2648"
+  year: 2026
+  status: in-press

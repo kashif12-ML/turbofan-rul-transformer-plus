@@ -1,0 +1,12 @@
+{
+  "batch_size": 64,
+  "blocks": 4,
+  "config_hash": "0945a2485742",
+  "d_model": 32,
+  "dropout": 0.2,
+  "ff_mult": 4,
+  "heads": 4,
+  "lr": 0.001,
+  "source": "random",
+  "window": 50
+}

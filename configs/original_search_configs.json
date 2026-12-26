@@ -1,0 +1,59 @@
+{
+  "_source": "Configurations selected by an earlier preliminary search; used only as candidate 0 of the hyperparameter search. They are not the configurations of the published models (see search_results/<subset>/selected.json).",
+  "FD001": {
+    "window": 120,
+    "d_model": 48,
+    "heads": 10,
+    "blocks": 5,
+    "ff_mult": 6,
+    "dropout": 0.2,
+    "lr": 0.001,
+    "batch_size": 128,
+    "max_epochs": 600,
+    "patience": 20,
+    "n_regimes": 6,
+    "regime_emb_dim": 8
+  },
+  "FD002": {
+    "window": 100,
+    "d_model": 60,
+    "heads": 8,
+    "blocks": 6,
+    "ff_mult": 6,
+    "dropout": 0.2,
+    "lr": 0.0008,
+    "batch_size": 64,
+    "max_epochs": 500,
+    "patience": 12,
+    "n_regimes": 6,
+    "regime_emb_dim": 8
+  },
+  "FD003": {
+    "window": 140,
+    "d_model": 40,
+    "heads": 6,
+    "blocks": 5,
+    "ff_mult": 4,
+    "dropout": 0.25,
+    "lr": 0.001,
+    "batch_size": 64,
+    "max_epochs": 500,
+    "patience": 12,
+    "n_regimes": 6,
+    "regime_emb_dim": 8
+  },
+  "FD004": {
+    "window": 60,
+    "d_model": 60,
+    "heads": 10,
+    "blocks": 4,
+    "ff_mult": 2,
+    "dropout": 0.1,
+    "lr": 0.0008,
+    "batch_size": 64,
+    "max_epochs": 500,
+    "patience": 12,
+    "n_regimes": 6,
+    "regime_emb_dim": 8
+  }
+}

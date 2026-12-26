@@ -1,0 +1,74 @@
+{
+  "cap": 125,
+  "config": {
+    "batch_size": 64,
+    "blocks": 2,
+    "d_model": 32,
+    "dropout": 0.2,
+    "ff_mult": 4,
+    "heads": 2,
+    "lr": 0.001,
+    "max_epochs": 300,
+    "n_regimes": 6,
+    "patience": 15,
+    "regime_emb_dim": 8,
+    "window": 80
+  },
+  "criterion": "lowest mean RMSE over 3 engine-disjoint folds on test-like cut validation inputs (10 random cuts per validation engine, min 20 cycles); official test data never used",
+  "cut_rmse_mean": 15.043112512513552,
+  "cut_rmse_sd": 1.2063005996233278,
+  "n_trials_complete": 31,
+  "n_trials_started": 31,
+  "normalisation": "global",
+  "original_config_cut_rmse": 46.61888114889805,
+  "search_hours": 3.5553403165597244,
+  "search_space": {
+    "batch_size": [
+      64,
+      128
+    ],
+    "blocks": [
+      2,
+      3,
+      4,
+      5
+    ],
+    "d_model": [
+      32,
+      48,
+      64,
+      96
+    ],
+    "dropout": [
+      0.1,
+      0.2,
+      0.3
+    ],
+    "ff_mult": [
+      2,
+      4
+    ],
+    "heads": [
+      2,
+      4,
+      8
+    ],
+    "lr": [
+      0.0005,
+      0.001
+    ],
+    "window": [
+      30,
+      40,
+      50,
+      60,
+      80,
+      100
+    ]
+  },
+  "seed": 1337,
+  "source": "random",
+  "subset": "FD002",
+  "trial": "trial_013",
+  "variant": "full"
+}

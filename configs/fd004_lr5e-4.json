@@ -1,0 +1,17 @@
+{
+  "_note": "FD004 selected configuration with lr=5e-4 (robustness check of the global-normalisation ablation only)",
+  "FD004": {
+    "batch_size": 64,
+    "blocks": 3,
+    "d_model": 96,
+    "dropout": 0.2,
+    "ff_mult": 4,
+    "heads": 8,
+    "lr": 0.0005,
+    "max_epochs": 300,
+    "n_regimes": 6,
+    "patience": 15,
+    "regime_emb_dim": 8,
+    "window": 80
+  }
+}

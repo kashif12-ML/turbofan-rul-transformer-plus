@@ -1,0 +1,22 @@
+\begin{table}[t]
+\centering
+\caption{FD004: per-cluster versus global input normalisation at several learning rates (5-seed ensembles; collapsed: seeds whose predictions are nearly constant across test engines).}
+\label{tab:fd004_norm_lr}
+\footnotesize
+\begin{tabular}{@{}lllrrr@{}}
+\toprule
+Normalisation & LR & Embedding & RMSE & Single-model RMSE & Collapsed \\
+\midrule
+per-cluster & 1e-3 (selected) & yes & 14.31 & 15.93 $\pm$ 0.61 & 0/5 \\
+per-cluster & 1e-3 (selected) & no & 14.40 & 16.02 $\pm$ 0.73 & 0/5 \\
+global & 1e-3 (selected) & yes & 41.94 & 42.27 $\pm$ 1.66 & 4/5 \\
+global & 1e-3 (selected) & no & 42.98 & 42.99 $\pm$ 0.01 & 5/5 \\
+global & 5e-4 & yes & 16.25 & 18.21 $\pm$ 2.32 & 0/5 \\
+global & 5e-4 & no & 15.52 & 17.38 $\pm$ 0.93 & 0/5 \\
+global & 2e-4 & yes & 15.78 & 17.03 $\pm$ 1.15 & 0/5 \\
+global & 2e-4 & no & 19.62 & 21.16 $\pm$ 1.77 & 0/5 \\
+global & 1e-4 & yes & 17.00 & 18.01 $\pm$ 0.97 & 0/5 \\
+global & 1e-4 & no & 20.53 & 21.61 $\pm$ 2.76 & 0/5 \\
+\bottomrule
+\end{tabular}
+\end{table}

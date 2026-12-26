@@ -1,0 +1,16 @@
+Method,Subset,RMSE,PICP_%,PINAW_%,Interval,Calibration set
+"Yang et al. (2026), ASEJ 17:103992",FD001,11.71,96.95,37.5,mean +/- (sigma_MC + Q0.95 of calibration residuals),see paper
+"Yang et al. (2026), ASEJ 17:103992",FD003,10.5,97.99,38.0,mean +/- (sigma_MC + Q0.95 of calibration residuals),see paper
+"Yang et al. (2025), IJSIMM 24:611",FD001,10.99,97.65,36.13,raw MC dropout,see paper
+"Yilma et al. (2026), C&IE 216:111979 (DET-MCD)",FD001,10.46,97.0,38.24,Gaussian +/-1.96 sigma_total (evidential + MC),see paper
+"Yilma et al. (2026), C&IE 216:111979 (DET-MCD)",FD002,12.05,96.14,34.3,Gaussian +/-1.96 sigma_total (evidential + MC),see paper
+"Yilma et al. (2026), C&IE 216:111979 (DET-MCD)",FD003,8.99,98.0,33.09,Gaussian +/-1.96 sigma_total (evidential + MC),see paper
+"Yilma et al. (2026), C&IE 216:111979 (DET-MCD)",FD004,13.96,98.0,77.57,Gaussian +/-1.96 sigma_total (evidential + MC),see paper
+"Transformer+ (this work), calibrated",FD001,13.734716947763637,95.0,50.577946032507946,point +/- conformal-style quantile,held-out training engines
+"Transformer+ (this work), raw MC dropout",FD001,13.734716947763637,64.0,20.620711375091034,quantiles of 5 x 50 MC samples,none
+"Transformer+ (this work), calibrated",FD002,12.820507384983832,96.91119691119691,55.52178390887605,point +/- conformal-style quantile,held-out training engines
+"Transformer+ (this work), raw MC dropout",FD002,12.820507384983832,55.21235521235521,18.37797725901884,quantiles of 5 x 50 MC samples,none
+"Transformer+ (this work), calibrated",FD003,13.422230270846715,94.0,51.59027356059612,point +/- conformal-style quantile,held-out training engines
+"Transformer+ (this work), raw MC dropout",FD003,13.422230270846715,65.0,17.186010985815223,quantiles of 5 x 50 MC samples,none
+"Transformer+ (this work), calibrated",FD004,14.313451182970567,95.96774193548387,56.38482230050223,point +/- conformal-style quantile,held-out training engines
+"Transformer+ (this work), raw MC dropout",FD004,14.313451182970567,62.903225806451616,18.558141564120767,quantiles of 5 x 50 MC samples,none

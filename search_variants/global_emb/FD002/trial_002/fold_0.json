@@ -1,0 +1,13 @@
+{
+  "best_epoch": 21,
+  "best_val_mse": 286.9283752441406,
+  "cut_mae": 12.514145851135254,
+  "cut_padded_share": 0.167816091954023,
+  "cut_rmse": 18.252451843965982,
+  "epochs_ran": 36,
+  "n_cut_inputs": 870,
+  "n_fit_windows": 27320,
+  "n_parameters": 362353,
+  "seconds": 186.86578646406997,
+  "status": "ok"
+}

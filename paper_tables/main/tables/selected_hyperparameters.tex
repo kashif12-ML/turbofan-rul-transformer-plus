@@ -1,0 +1,16 @@
+\begin{table*}[t]
+\centering
+\caption{Selected Transformer+ configurations (validation-only search, RUL cap 125). Epochs: mean phase-A best epoch over seeds, used for retraining on all training engines.}
+\label{tab:selected_hyperparameters}
+\footnotesize
+\begin{tabular}{@{}lrrrrrrrrrrrr@{}}
+\toprule
+Subset & $W$ & $d_{\mathrm{model}}$ & $H_a$ & $N_b$ & $m_{\mathrm{ff}}$ & Dropout & LR & Batch & $d_r$ & $K$ & Params & Epochs \\
+\midrule
+FD001 & 50 & 48 & 2 & 2 & 2 & 0.3 & 0.0005 & 64 & 8 & 6 & 48k & 11.6 \\
+FD002 & 80 & 32 & 2 & 2 & 4 & 0.2 & 0.001 & 64 & 8 & 6 & 30k & 5.4 \\
+FD003 & 50 & 48 & 4 & 3 & 4 & 0.2 & 0.001 & 128 & 8 & 6 & 98k & 11.8 \\
+FD004 & 80 & 96 & 8 & 3 & 4 & 0.2 & 0.001 & 64 & 8 & 6 & 384k & 9.0 \\
+\bottomrule
+\end{tabular}
+\end{table*}

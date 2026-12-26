@@ -1,0 +1,16 @@
+\begin{table*}[t]
+\centering
+\caption{Predictive uncertainty on the official test engines. Raw: central intervals of 250 pooled MC-dropout samples per engine (5 seeds $\times$ 50 passes). Calibrated: split-conformal intervals (absolute residuals) fitted on test-like validation inputs of held-out training engines and applied unchanged to the test engines. Percentages are empirical coverage of the nominal level.}
+\label{tab:unc_summary}
+\footnotesize
+\begin{tabular}{@{}lrrrrrrrr@{}}
+\toprule
+Subset & Mean $\sigma$ & CRPS & Raw 80\% & Raw 95\% & Calibrated 80\% & Calibrated 95\% & Raw 95\% width & Calibrated 95\% width \\
+\midrule
+FD001 & 6.90 & 7.783 & 50.0\% & 64.0\% & 82.0\% & 95.0\% & 24.33 & 59.68 \\
+FD002 & 6.29 & 7.018 & 45.6\% & 55.2\% & 83.8\% & 96.9\% & 21.87 & 66.07 \\
+FD003 & 5.85 & 7.247 & 50.0\% & 65.0\% & 80.0\% & 94.0\% & 20.45 & 61.39 \\
+FD004 & 6.53 & 7.334 & 52.8\% & 62.9\% & 83.1\% & 96.0\% & 22.08 & 67.10 \\
+\bottomrule
+\end{tabular}
+\end{table*}

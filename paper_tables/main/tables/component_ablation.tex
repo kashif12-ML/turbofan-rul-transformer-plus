@@ -1,0 +1,43 @@
+\begin{table*}[t]
+\centering
+\caption{Component-wise ablation (5-seed ensemble). $\Delta$RMSE: variant minus Full, with a paired engine-level bootstrap 95\% CI; ``Full better (seeds)'': seeds in which the Full model had the lower RMSE. ``Full without convolution'' is the same architecture as ``Base + regime + channel attention''.}
+\label{tab:component_ablation}
+\footnotesize
+\begin{tabular}{@{}lrrrrrrrr@{}}
+\toprule
+Subset & Configuration & RMSE & Single-model RMSE & $\Delta$RMSE vs Full [95\% CI] & Full better (seeds) & MAE & $R^2$ & NASA \\
+\midrule
+FD001 & Base Transformer & 15.29 & 16.11 $\pm$ 1.26 & +1.56 [-0.57, +3.67] & 3/5 & 10.88 & 0.854 & 387.1 \\
+FD001 & Base + regime & 14.44 & 15.30 $\pm$ 0.83 & +0.71 [-1.58, +2.90] & 4/5 & 10.51 & 0.870 & 351.0 \\
+FD001 & Base + regime + channel attention & 13.98 & 15.42 $\pm$ 1.97 & +0.25 [-1.46, +2.07] & 3/5 & 10.32 & 0.878 & 293.3 \\
+FD001 & Full Transformer+ & 13.73 & 15.36 $\pm$ 0.78 & -- & -- & 10.38 & 0.883 & 272.3 \\
+FD001 & Full without regime embedding & 14.11 & 15.58 $\pm$ 0.86 & +0.37 [-0.78, +1.52] & 4/5 & 10.66 & 0.876 & 303.1 \\
+FD001 & Full without channel attention & 13.89 & 15.74 $\pm$ 1.90 & +0.16 [-1.33, +1.57] & 3/5 & 10.29 & 0.880 & 273.0 \\
+FD001 & Full without convolution & 13.98 & 15.42 $\pm$ 1.97 & +0.25 [-1.46, +2.07] & 3/5 & 10.32 & 0.878 & 293.3 \\
+\midrule
+FD002 & Base Transformer & 12.98 & 14.66 $\pm$ 0.82 & +0.16 [-1.08, +1.42] & 3/5 & 10.09 & 0.909 & 687.2 \\
+FD002 & Base + regime & 12.88 & 14.49 $\pm$ 0.78 & +0.06 [-1.35, +1.67] & 2/5 & 9.38 & 0.910 & 639.5 \\
+FD002 & Base + regime + channel attention & 12.75 & 14.00 $\pm$ 0.82 & -0.07 [-1.30, +1.15] & 1/5 & 9.64 & 0.912 & 675.0 \\
+FD002 & Full Transformer+ & 12.82 & 14.44 $\pm$ 0.43 & -- & -- & 9.35 & 0.911 & 712.8 \\
+FD002 & Full without regime embedding & 12.87 & 14.60 $\pm$ 0.81 & +0.05 [-0.75, +0.85] & 3/5 & 9.50 & 0.910 & 692.8 \\
+FD002 & Full without channel attention & 14.15 & 16.33 $\pm$ 1.02 & +1.33 [+0.09, +2.59] & 5/5 & 10.12 & 0.891 & 763.7 \\
+FD002 & Full without convolution & 12.75 & 14.00 $\pm$ 0.82 & -0.07 [-1.30, +1.15] & 1/5 & 9.64 & 0.912 & 675.0 \\
+\midrule
+FD003 & Base Transformer & 15.53 & 16.99 $\pm$ 1.96 & +2.11 [+0.06, +4.48] & 4/5 & 10.62 & 0.843 & 679.8 \\
+FD003 & Base + regime & 14.96 & 16.23 $\pm$ 1.04 & +1.53 [-0.40, +3.51] & 5/5 & 10.17 & 0.854 & 503.0 \\
+FD003 & Base + regime + channel attention & 14.81 & 15.91 $\pm$ 1.04 & +1.39 [-0.62, +3.41] & 4/5 & 9.90 & 0.857 & 616.6 \\
+FD003 & Full Transformer+ & 13.42 & 14.61 $\pm$ 0.79 & -- & -- & 9.20 & 0.883 & 394.4 \\
+FD003 & Full without regime embedding & 12.94 & 14.25 $\pm$ 0.45 & -0.48 [-1.58, +0.53] & 2/5 & 8.85 & 0.891 & 344.9 \\
+FD003 & Full without channel attention & 14.25 & 15.50 $\pm$ 1.05 & +0.83 [-0.38, +2.19] & 4/5 & 10.13 & 0.868 & 379.0 \\
+FD003 & Full without convolution & 14.81 & 15.91 $\pm$ 1.04 & +1.39 [-0.62, +3.41] & 4/5 & 9.90 & 0.857 & 616.6 \\
+\midrule
+FD004 & Base Transformer & 15.01 & 16.30 $\pm$ 0.41 & +0.70 [-0.28, +1.61] & 4/5 & 10.02 & 0.878 & 1163.3 \\
+FD004 & Base + regime & 15.39 & 16.76 $\pm$ 0.78 & +1.08 [+0.22, +2.02] & 4/5 & 10.60 & 0.872 & 1182.9 \\
+FD004 & Base + regime + channel attention & 14.55 & 15.94 $\pm$ 1.00 & +0.24 [-0.90, +1.31] & 2/5 & 9.86 & 0.885 & 966.9 \\
+FD004 & Full Transformer+ & 14.31 & 15.93 $\pm$ 0.61 & -- & -- & 9.73 & 0.889 & 927.3 \\
+FD004 & Full without regime embedding & 14.40 & 16.02 $\pm$ 0.73 & +0.09 [-0.61, +0.84] & 3/5 & 9.98 & 0.888 & 947.9 \\
+FD004 & Full without channel attention & 15.54 & 16.61 $\pm$ 0.24 & +1.23 [+0.64, +1.87] & 4/5 & 10.74 & 0.869 & 1062.6 \\
+FD004 & Full without convolution & 14.55 & 15.94 $\pm$ 1.00 & +0.24 [-0.90, +1.31] & 2/5 & 9.86 & 0.885 & 966.9 \\
+\bottomrule
+\end{tabular}
+\end{table*}

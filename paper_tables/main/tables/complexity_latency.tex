@@ -1,0 +1,16 @@
+\begin{table*}[t]
+\centering
+\caption{Model size and measured inference time on NVIDIA GeForce RTX 3070 (median of repeated runs). The 50-pass columns are the cost of one uncertainty-aware prediction for one engine.}
+\label{tab:complexity}
+\footnotesize
+\begin{tabular}{@{}lrrrrrr@{}}
+\toprule
+Subset & Params & MFLOPs & 1 pass, batch 1 (ms) & 1 pass, per sample at batch 256 (ms) & 50 passes, one engine, batched (ms) & 50 passes, one engine, sequential (ms) \\
+\midrule
+FD001 & 48k & 5.3 & 3.15 & 0.014 & 4.39 & 214.2 \\
+FD002 & 30k & 6.2 & 3.14 & 0.014 & 4.24 & 209.2 \\
+FD003 & 98k & 10.7 & 4.29 & 0.021 & 5.68 & 275.6 \\
+FD004 & 384k & 65.9 & 4.28 & 0.059 & 5.62 & 278.5 \\
+\bottomrule
+\end{tabular}
+\end{table*}

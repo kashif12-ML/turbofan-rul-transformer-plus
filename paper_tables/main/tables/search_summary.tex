@@ -1,0 +1,16 @@
+\begin{table}[t]
+\centering
+\caption{Hyperparameter search cost and outcome. Validation RMSE: mean over 3 engine-disjoint folds on test-like truncated validation histories; the official test set was not used.}
+\label{tab:search_summary}
+\footnotesize
+\begin{tabular}{@{}lrrrrr@{}}
+\toprule
+Subset & Trials completed & Search time (GPU h) & Minutes per trial (3 folds) & Validation RMSE, selected & Validation RMSE, original config \\
+\midrule
+FD001 & 31 & 1.99 & 3.9 & 14.06 & 16.17 \\
+FD002 & 31 & 2.83 & 5.5 & 15.64 & 17.63 \\
+FD003 & 31 & 2.20 & 4.3 & 14.46 & 17.53 \\
+FD004 & 31 & 3.38 & 6.5 & 16.57 & 17.20 \\
+\bottomrule
+\end{tabular}
+\end{table}

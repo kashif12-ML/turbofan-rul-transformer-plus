@@ -1,0 +1,20 @@
+__pycache__/
+.venv/
+venv/
+# raw C-MAPSS files (download from NASA)
+CMAPSSData/*
+!CMAPSSData/README.md
+# new runs and checks
+rerun/
+smoke/
+check/
+my_preds/
+logs/
+*_jobs.txt
+# large files distributed through Releases
+*.zip
+mc_samples.npz
+prepared_cut_validation.npz
+test_scaled.csv.gz
+*.weights.h5
+!results/cap125/*/seed_*/full/model.weights.h5

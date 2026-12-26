@@ -1,0 +1,12 @@
+{
+  "batch_size": 64,
+  "blocks": 2,
+  "config_hash": "bab7fa912adb",
+  "d_model": 96,
+  "dropout": 0.3,
+  "ff_mult": 4,
+  "heads": 8,
+  "lr": 0.0005,
+  "source": "random",
+  "window": 60
+}

@@ -1,0 +1,6 @@
+# The paper used TensorFlow 2.20 (Keras 3) with Python 3.10.
+tensorflow==2.20.*
+numpy
+pandas>=2.2,<3
+scikit-learn>=1.6
+matplotlib

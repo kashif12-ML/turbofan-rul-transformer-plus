@@ -1,0 +1,18 @@
+\begin{table}[t]
+\centering
+\caption{FD001 sensitivity to the RUL cap with the architecture, training protocol and all 100 test engines held fixed (Full Transformer+, 5-seed ensemble).}
+\label{tab:cap_ablation}
+\footnotesize
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+RUL cap $H$ & RMSE & MAE & $R^2$ & NASA Score \\
+\midrule
+60 & 2.95 & 1.65 & 0.974 & 17.1 \\
+80 & 5.54 & 3.57 & 0.957 & 48.5 \\
+100 & 9.07 & 6.59 & 0.930 & 113.0 \\
+120 & 13.04 & 9.76 & 0.890 & 239.6 \\
+125 & 13.73 & 10.38 & 0.883 & 272.3 \\
+130 & 14.34 & 10.81 & 0.876 & 306.8 \\
+\bottomrule
+\end{tabular}
+\end{table}

@@ -1,0 +1,23 @@
+\begin{table}[t]
+\centering
+\caption{Test error for engines whose observed history is shorter than the window (left-padded) versus the rest.}
+\label{tab:padding}
+\footnotesize
+\begin{tabular}{@{}lrrrrrr@{}}
+\toprule
+Subset & Test engines & n & RMSE & MAE & Median true RUL & Median history \\
+\midrule
+FD001 & not padded & 93 & 13.27 & 10.07 & 82 & 137 \\
+FD001 & left-padded & 7 & 18.88 & 14.42 & 112 & 39 \\
+\midrule
+FD002 & not padded & 188 & 11.06 & 8.19 & 54 & 158 \\
+FD002 & left-padded & 71 & 16.60 & 12.42 & 125 & 59 \\
+\midrule
+FD003 & not padded & 97 & 13.62 & 9.44 & 71 & 152 \\
+FD003 & left-padded & 3 & 1.71 & 1.59 & 125 & 41 \\
+\midrule
+FD004 & not padded & 206 & 13.75 & 9.50 & 74 & 176 \\
+FD004 & left-padded & 42 & 16.82 & 10.89 & 125 & 51 \\
+\bottomrule
+\end{tabular}
+\end{table}
