@@ -41,7 +41,7 @@ python predict.py --out my_preds     # also saves RUL, MC-dropout sd and calibra
 ## Reproduce the tables
 
 The analysis scripts read stored MC-dropout samples, which are too large for the Git repository. Download the
-archives from the [Releases](../../releases) page and unzip them in the repository folder:
+archives from the [Releases](https://github.com/kashif12-ML/turbofan-rul-transformer-plus/releases) page and unzip them in the repository folder:
 
 | Archive | Contents |
 |---|---|
